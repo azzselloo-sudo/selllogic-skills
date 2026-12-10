@@ -20,7 +20,7 @@ Claude Code 에서:
 | `selllogic-toolkit` | 심화반 교보재 10종 | 스터디 자체 제작 |
 | `selllogic-marketing` | 마케팅 스킬 49종 + 활용 가이드 | MIT · Corey Haines |
 | `selllogic-design` | 프론트 디자인 톤 7종 + 활용 가이드 | MIT · Leonxlnx |
-| `selllogic-free` | 1인 사업자용 무료 절차 스킬 4종 | 셀로직 자체 제작 |
+| `selllogic-free` | 1인 사업자용 무료 절차 스킬 5종 | 셀로직 자체 제작 |
 
 `selllogic-marketing` 과 `selllogic-design` 은 **원문 그대로**다. 고치지 않았으므로 업스트림이 갱신되면
 그대로 따라갈 수 있다. 대신 각 플러그인의 `USAGE.md` 에 "언제 무엇을 켜는지 + 실전 함정"을 적어 두었다.
@@ -57,6 +57,7 @@ Claude Code 에서:
 | `smartstore-nbaesong-fassto` | N배송을 파스토 풀필먼트로 켜고 점검. 세 곳이 모두 켜져야 동작하는 지점 |
 | `repo-secret-scan` | 저장소를 남에게 주거나 공개하기 전에 비밀키·고객명·내부 경로를 지금 파일과 커밋 이력까지 검사(스크립트 포함) |
 | `windows-task-scheduler-silent-fail` | 윈도우 예약 작업이 결과 0 인데 안 도는 경우의 원인과 등록·검증 절차 |
+| `mcp-connect-autopilot` | 노션·Gmail·구글 드라이브·캘린더 MCP 연결을 브라우저 클릭 없이 Claude 가 끝낸다(로그인해 둔 크롬 프로필 + 숨은 데스크톱, 스크립트 포함) |
 
 ## 쓰는 법
 
